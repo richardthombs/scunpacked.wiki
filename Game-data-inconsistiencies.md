@@ -10,4 +10,6 @@
 The Drake Caterpillar's `vehicleRole` is `@vehicle_class_mediumfreight` but it should probably be `@vehicle_class_heavyfreight` (currently it shows up as the same size as a regular Freelancer).
 
 #### 4. Anvil Carrack has wrong mass
-The root part has got `mass="97858‬.0d"` but it should probably be about 6,440,971kg (as it accelerates at 2.5G)
+The root part has got `mass="97858‬.0d"` and a PDF marker at the end. Mass should probably be about 6,440,971kg (as it accelerates at 2.5G)
+
+#### 5. Aegis Avenger has got a PDF marker at the end of its `mass`.
