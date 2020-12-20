@@ -13,3 +13,6 @@ Maybe not an issue, but I can't parse such strings as numbers.
 
 #### 6. The Gladius' life support has got a S1 weapon hardpoint
 `EntityClassDefinition.LFSP_Gladius` has cot an `SItemPortDef` which accepts a `WeaponGun.Gun` or a `Turret.GunTurret`.
+
+#### 7. The Tumbril Cyclone AA's turret module is marked as a cargo container
+`AttachDef Type="Container" SubType="Cargo"` should probably be `AttachDef Type="TurretBase" SubType="MannedTurret"`
