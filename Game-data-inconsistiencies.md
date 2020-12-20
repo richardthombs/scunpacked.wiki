@@ -2,10 +2,6 @@
 
 `ANVL_Pisces_Thruster_Retro_Right` has 121kN thrust, `ANVL_Pisces_Thruster_Retro_Left` has 421kN
 
-#### 2. Aegis Gladius Valiant has wrong sized missiles
-
-`hardpoint_missilerack_left_wing_outer` and `hardpoint_missilerack_right_wing_outer` both have `MSD-431` missile racks, but the first missile is a Size 3 Viper III rather than (presumably) a Pioneer I like the other slots.
-
 #### 3. Drake Caterpillar has wrong role
 The Drake Caterpillar's `vehicleRole` is `@vehicle_class_mediumfreight` but it should probably be `@vehicle_class_heavyfreight` (currently it shows up as the same size as a regular Freelancer).
 
