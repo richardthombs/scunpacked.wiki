@@ -16,4 +16,4 @@ The root part has got `mass="97858‬.0d"` and a PDF marker at the end. Mass sho
 Maybe not an issue, but I can't parse such strings as numbers.
 
 #### 6. The Gladius' life support has got a S1 weapon hardpoint
-`EntityClassDefinition.LFSP_Gladius` has cot an `SItemPortDef` which accepts a `WeaponGun.Gun` or a `Turret.GunTurret`
+`EntityClassDefinition.LFSP_Gladius` has cot an `SItemPortDef` which accepts a `WeaponGun.Gun` or a `Turret.GunTurret`.
